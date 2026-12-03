@@ -1,0 +1,4 @@
+# Only needed for development: re-creating the sample PDF and running tests with pytest.
+-r requirements.txt
+pytest>=8,<9
+reportlab>=4,<6
