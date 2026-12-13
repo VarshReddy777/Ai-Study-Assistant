@@ -276,24 +276,7 @@ With `sample_documents/rag_overview.pdf`:
 - *What chunk size and overlap are a common starting point?*
 - *What is the capital of Australia?* → the bot should reply that it cannot find this in the document.
 
-## Screenshots
 
-Add your own screenshots after running the app so your GitHub page shows the real UI.
-
-1. Run the app and upload the sample PDF.
-2. Capture each view with **Win + Shift + S** and save the images in `docs/screenshots/`:
-   - `01-upload.png` - sidebar after processing a PDF
-   - `02-answer.png` - an answer with source pages
-   - `03-passages.png` - the expanded "Retrieved passages" section
-   - `04-not-found.png` - a question the document cannot answer
-3. Paste this block into this section of the README:
-
-```markdown
-![Upload and processing](docs/screenshots/01-upload.png)
-![Answer with page references](docs/screenshots/02-answer.png)
-![Retrieved passages](docs/screenshots/03-passages.png)
-![Not-found handling](docs/screenshots/04-not-found.png)
-```
 
 ## Design decisions
 
